@@ -11,7 +11,7 @@
   "dependencies": {
     "@ctrip/crn": "git+http://git.dev.sh.ctripcorp.com/crn/crn.git#rel/8.14",
     "react": "16.9.0",
-    "react-native": "0.61.2"
+    "react-native": "0.82.1"
   },
   "iconFont": [
     "crn_font_ibudiytour"
